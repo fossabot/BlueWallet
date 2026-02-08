@@ -3,6 +3,7 @@
 [![GitHub tag](https://img.shields.io/badge/dynamic/json.svg?url=https://raw.githubusercontent.com/Groestlcoin/BlueWallet/master/package.json&query=$.version&label=Version)](https://github.com/Groestlcoin/BlueWallet)
 [![CircleCI](https://circleci.com/gh/Groestlcoin/BlueWallet.svg?style=svg)](https://circleci.com/gh/Groestlcoin/BlueWallet)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2FBlueWallet.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2FBlueWallet?ref=badge_shield)
 ![](https://img.shields.io/github/license/Groestlcoin/BlueWallet.svg)
 
 Thin Groestlcoin Wallet.
@@ -95,6 +96,9 @@ npm run test
 ## LICENSE
 
 MIT
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2FBlueWallet.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2FBlueWallet?ref=badge_large)
 
 ## Translations
 
